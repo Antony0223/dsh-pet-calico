@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# npm / corepack
+*.tgz
+.corepack/
+.bin/
+
+# logs / os
+*.log
+.DS_Store

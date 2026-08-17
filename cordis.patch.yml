@@ -1,0 +1,9 @@
+# dsh-pet-calico patch: mounts the pet plugin's browser roster row.
+# Applied after every in-box bundle layer (this bundle is appended last in
+# dsh.profile.bundles), so the row lands after the built-in client plugins
+# whose services it injects (runtime, ui-theme, ui-layout, locale,
+# ui-settings-general). The node half is a no-op presence plugin; every
+# feature lives in the browser half (lib/client.js).
+- insert:
+    - id: dsh-pet-calico
+      name: dsh-pet-calico
